@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Google Maps public name and NAP directly verified in browser",
+    "source": "https://www.google.com/maps?cid=11759787770904411769",
+    "csvName": "鮨 西光",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "17:30-23:00",
+      "火曜日の営業時間": "17:30-23:00",
+      "水曜日の営業時間": "17:30-23:00",
+      "木曜日の営業時間": "17:30-23:00",
+      "金曜日の営業時間": "17:30-23:00",
+      "土曜日の営業時間": "11:00-13:00, 17:30-23:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=11759787770904411769",
+    "https://sushisaikou.com/",
+    "https://sushisaikou.com/reserve/",
+    "https://sushisaikou.com/cancelpolicy/",
+    "https://www.tablecheck.com/ja/shops/sushisaikou/reserve"
+  ],
+  "photoSource": {
+    "folder": "1lREK8ZJltBEnOzPQ0y8fboURrA6mA9xN",
+    "hero": {
+      "driveId": "1IFlpsu0lwiuwXWMSI4dXVpN6V_5YNEl8",
+      "title": "EBCE0B93-BD11-45AF-8A24-A2A758B8897F.jpeg",
+      "width": 1566,
+      "height": 1044
+    },
+    "detail": {
+      "driveId": "1iYkd6ccG_t7-56P9zfUrSFTCy54TS9dm",
+      "title": "EDA232A5-69D1-4DC5-B500-26ED5D7127F6.jpeg",
+      "width": 1566,
+      "height": 1044
+    }
+  },
+  "omissions": [
+    "公式予約ページの終了22:30とトップ/Googleの23:00が異なるため、通常営業時間はGoogleを優先。開始枠と最終入店は予約画面で確認。",
+    "公式予約ページ英語に事前決済と現地払いの混在があるため、TableCheckの現地支払い案内を優先し、支払い方法全般は断定しない。",
+    "キャンセルページの電話050番号は本文に流用せず、Googleと現行TableCheckの011-511-1544を使用。",
+    "InstagramはGoogleマップの店舗オーナー投稿とのURL一致を確認したが、プロフィールの直接表示はweb取得制限により未確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
